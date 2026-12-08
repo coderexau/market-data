@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:18:22Z",
+ "updated": "2026-12-08T03:19:14Z",
  "series": {
   "DFEDTARU": {
    "last": "2026-12-07",
@@ -368,7 +368,10 @@
    "problem": ""
   },
   "AUD": {
-   "problem": "RuntimeError: column not found in f11.1"
+   "last": "2026-12-07",
+   "rows": 988,
+   "src": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+   "problem": ""
   },
   "AU10": {
    "last": "2026-11-30",
@@ -401,7 +404,5 @@
    "problem": ""
   }
  },
- "problems": {
-  "AUD": "RuntimeError: column not found in f11.1"
- }
+ "problems": {}
 }
