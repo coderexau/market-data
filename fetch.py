@@ -101,9 +101,9 @@ def rba(table, match, k, src):
             except ValueError: pass
     if not rows: print("RBA rows", table, rdr[:15], file=sys.stderr)
     save(k, rows, src, "2000-01-01")
-step("RBA", lambda: rba("f1.1", r"cash rate target", "RBA", "https://www.rba.gov.au/statistics/cash-rate/"))
+step("RBA", lambda: rba("f1", r"cash rate target", "RBA", "https://www.rba.gov.au/statistics/cash-rate/"))
 step("AUD", lambda: rba("f11.1", r"A\$1=USD|AUD/USD", "AUD", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"))
-step("AU10", lambda: rba("f2.1", r"10 ?years?", "AU10", "https://www.rba.gov.au/statistics/tables/#interest-rates"))
+step("AU10", lambda: rba("f2", r"10 ?years?", "AU10", "https://www.rba.gov.au/statistics/tables/#interest-rates"))
 
 # Shiller monthly S&P 500: trailing PE and CAPE
 def shiller():
