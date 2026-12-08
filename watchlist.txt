@@ -1,0 +1,27 @@
+# Yahoo symbols for the Stocks tab, one per line
+0700.HK
+7203.T
+A200.AX
+AAPL
+AMZN
+ASML
+BHP.AX
+BTC-AUD
+CBA.AX
+CSL.AX
+GLD
+GMG.AX
+GOOGL
+INDA
+IVV
+JPM
+LLY
+MQG.AX
+MSFT
+NVDA
+NXT.AX
+TSM
+VT
+WDS.AX
+WOW.AX
+XOM
