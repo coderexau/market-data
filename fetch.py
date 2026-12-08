@@ -42,7 +42,7 @@ def get(url, tries=3):
 def step(name, fn):
     try: fn()
     except Exception as e:
-        MAN["series"].setdefault(name, {})["problem"] = str(e)[:200]
+        MAN["series"].setdefault(name, {})["problem"] = (type(e).__name__ + ": " + str(e))[:200]
         print("FAILED", name, e, file=sys.stderr)
 
 # FRED: official US data, full history as CSV
@@ -80,22 +80,30 @@ for sym in WATCH:
     step(k, lambda k=k, sym=sym: yahoo(k, sym))
 
 # RBA: cash rate target, AUD 4pm rate, Australian 10 year bond yield (official CSV tables)
-def rba(table, match, k, src, pct=False):
+def rba(table, match, k, src):
     r = get(f"https://www.rba.gov.au/statistics/tables/csv/{table}-data.csv")
-    lines = r.content.decode("latin-1").splitlines()
-    rdr = list(csv.reader(lines))
-    head = next(row for row in rdr if row and row[0].strip().lower() == "title")
-    col = next(i for i, t in enumerate(head) if re.search(match, t, re.I))
+    text = r.content.decode("utf-8-sig", errors="replace")
+    rdr = [[c.strip().lstrip("\ufeff") for c in row] for row in csv.reader(text.splitlines())]
+    head = next((row for row in rdr if row and row[0].lower() == "title"), None)
+    if head is None:
+        print("RBA layout", table, rdr[:12], file=sys.stderr); raise RuntimeError("no Title row in " + table)
+    col = next((i for i, t in enumerate(head) if i and re.search(match, t, re.I)), None)
+    if col is None:
+        print("RBA titles", table, head, file=sys.stderr); raise RuntimeError("column not found in " + table)
     rows = {}
     for row in rdr:
-        if row and re.match(r"\d{2}-[A-Za-z]{3}-\d{4}", row[0]) and len(row) > col and row[col].strip():
-            d = dt.datetime.strptime(row[0], "%d-%b-%Y").date().isoformat()
+        if not row or len(row) <= col or not row[col]: continue
+        for fmt in ("%d-%b-%Y", "%d/%m/%Y", "%Y-%m-%d", "%d-%b-%y"):
+            try: d = dt.datetime.strptime(row[0], fmt).date().isoformat(); break
+            except ValueError: d = None
+        if d:
             try: rows[d] = float(row[col])
             except ValueError: pass
+    if not rows: print("RBA rows", table, rdr[:15], file=sys.stderr)
     save(k, rows, src, "2000-01-01")
 step("RBA", lambda: rba("f1.1", r"cash rate target", "RBA", "https://www.rba.gov.au/statistics/cash-rate/"))
-step("AUD", lambda: rba("f11.1", r"^AUD/USD", "AUD", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"))
-step("AU10", lambda: rba("f2.1", r"10 years", "AU10", "https://www.rba.gov.au/statistics/tables/#interest-rates"))
+step("AUD", lambda: rba("f11.1", r"AUD/USD", "AUD", "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"))
+step("AU10", lambda: rba("f2.1", r"10 ?years?", "AU10", "https://www.rba.gov.au/statistics/tables/#interest-rates"))
 
 # Shiller monthly S&P 500: trailing PE and CAPE
 def shiller():
