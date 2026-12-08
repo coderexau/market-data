@@ -2,7 +2,7 @@ name: Update market data
 on:
   schedule:
     - cron: "17 22 * * 1-5"   # 9.17am Melbourne (AEDT), after US close
-    - cron: "17 21 * * 6"     # Saturday 8.17am Melbourne, before the weekly refresh
+    - cron: "25 21 * * 5"     # Saturday 8.25am Melbourne (Friday UTC), after the US Friday close
   workflow_dispatch: {}
 permissions:
   contents: write
