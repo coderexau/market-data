@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T03:20:23Z",
+ "updated": "2026-12-09T06:49:15Z",
  "series": {
   "DFEDTARU": {
-   "last": "2026-12-07",
-   "rows": 6566,
+   "last": "2026-12-08",
+   "rows": 6567,
    "src": "https://fred.stlouisfed.org/series/DFEDTARU",
    "problem": ""
   },
@@ -14,62 +14,62 @@
    "problem": ""
   },
   "DGS2": {
-   "last": "2026-12-04",
-   "rows": 6734,
+   "last": "2026-12-07",
+   "rows": 6735,
    "src": "https://fred.stlouisfed.org/series/DGS2",
    "problem": ""
   },
   "DGS10": {
-   "last": "2026-12-04",
-   "rows": 6734,
+   "last": "2026-12-07",
+   "rows": 6735,
    "src": "https://fred.stlouisfed.org/series/DGS10",
    "problem": ""
   },
   "DGS30": {
-   "last": "2026-12-04",
-   "rows": 6734,
+   "last": "2026-12-07",
+   "rows": 6735,
    "src": "https://fred.stlouisfed.org/series/DGS30",
    "problem": ""
   },
   "DFII10": {
-   "last": "2026-12-04",
-   "rows": 5985,
+   "last": "2026-12-07",
+   "rows": 5986,
    "src": "https://fred.stlouisfed.org/series/DFII10",
    "problem": ""
   },
   "T10YIE": {
-   "last": "2026-12-07",
-   "rows": 5986,
+   "last": "2026-12-08",
+   "rows": 5987,
    "src": "https://fred.stlouisfed.org/series/T10YIE",
    "problem": ""
   },
   "T10Y2Y": {
-   "last": "2026-12-07",
-   "rows": 6735,
+   "last": "2026-12-08",
+   "rows": 6736,
    "src": "https://fred.stlouisfed.org/series/T10Y2Y",
    "problem": ""
   },
   "T10Y3M": {
-   "last": "2026-12-07",
-   "rows": 6735,
+   "last": "2026-12-08",
+   "rows": 6736,
    "src": "https://fred.stlouisfed.org/series/T10Y3M",
    "problem": ""
   },
   "BAMLH0A0HYM2": {
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "rows": 784,
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "problem": ""
   },
   "BAMLC0A0CM": {
-   "last": "2026-12-04",
+   "last": "2026-12-07",
    "rows": 783,
    "src": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
    "problem": ""
   },
   "VIXCLS": {
-   "last": "2026-12-04",
-   "rows": 6807,
+   "last": "2026-12-07",
+   "rows": 6808,
    "src": "https://fred.stlouisfed.org/series/VIXCLS",
    "problem": ""
   },
@@ -86,14 +86,14 @@
    "problem": ""
   },
   "NIKKEI225": {
-   "last": "2026-12-07",
-   "rows": 6595,
+   "last": "2026-12-08",
+   "rows": 6596,
    "src": "https://fred.stlouisfed.org/series/NIKKEI225",
    "problem": ""
   },
   "DEXUSAL": {
-   "last": "2026-11-23",
-   "rows": 6742,
+   "last": "2026-12-04",
+   "rows": 6750,
    "src": "https://fred.stlouisfed.org/series/DEXUSAL",
    "problem": ""
   },
@@ -158,218 +158,218 @@
    "problem": ""
   },
   "AXJO": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2529,
    "src": "https://finance.yahoo.com/quote/^AXJO/history/",
    "problem": ""
   },
   "GSPC": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/^GSPC/history/",
    "problem": ""
   },
   "N225": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2441,
    "src": "https://finance.yahoo.com/quote/^N225/history/",
    "problem": ""
   },
   "HSI": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2460,
    "src": "https://finance.yahoo.com/quote/^HSI/history/",
    "problem": ""
   },
   "SSEC": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2426,
    "src": "https://finance.yahoo.com/quote/000001.SS/history/",
    "problem": ""
   },
   "GOLD": {
-   "last": "2026-12-07",
+   "last": "2026-12-09",
    "rows": 2515,
    "src": "https://finance.yahoo.com/quote/GC=F/history/",
    "problem": ""
   },
   "BRENT": {
-   "last": "2026-12-07",
+   "last": "2026-12-09",
    "rows": 2516,
    "src": "https://finance.yahoo.com/quote/BZ=F/history/",
    "problem": ""
   },
   "COPPER": {
-   "last": "2026-12-07",
+   "last": "2026-12-09",
    "rows": 2515,
    "src": "https://finance.yahoo.com/quote/HG=F/history/",
    "problem": ""
   },
   "s_0700_HK": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2461,
    "src": "https://finance.yahoo.com/quote/0700.HK/history/",
    "problem": ""
   },
   "s_7203_T": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2462,
    "src": "https://finance.yahoo.com/quote/7203.T/history/",
    "problem": ""
   },
   "s_A200_AX": {
-   "last": "2026-12-08",
-   "rows": 2178,
+   "last": "2026-12-09",
+   "rows": 2179,
    "src": "https://finance.yahoo.com/quote/A200.AX/history/",
    "problem": ""
   },
   "s_AAPL": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/AAPL/history/",
    "problem": ""
   },
   "s_AMZN": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/AMZN/history/",
    "problem": ""
   },
   "s_ASML": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/ASML/history/",
    "problem": ""
   },
   "s_BHP_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/BHP.AX/history/",
    "problem": ""
   },
   "s_BTC_AUD": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 3652,
    "src": "https://finance.yahoo.com/quote/BTC-AUD/history/",
    "problem": ""
   },
   "s_CBA_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/CBA.AX/history/",
    "problem": ""
   },
   "s_CSL_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/CSL.AX/history/",
    "problem": ""
   },
   "s_GLD": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/GLD/history/",
    "problem": ""
   },
   "s_GMG_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/GMG.AX/history/",
    "problem": ""
   },
   "s_GOOGL": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/GOOGL/history/",
    "problem": ""
   },
   "s_INDA": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/INDA/history/",
    "problem": ""
   },
   "s_IVV": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/IVV/history/",
    "problem": ""
   },
   "s_JPM": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/JPM/history/",
    "problem": ""
   },
   "s_LLY": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/LLY/history/",
    "problem": ""
   },
   "s_MQG_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/MQG.AX/history/",
    "problem": ""
   },
   "s_MSFT": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/MSFT/history/",
    "problem": ""
   },
   "s_NVDA": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/NVDA/history/",
    "problem": ""
   },
   "s_NXT_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/NXT.AX/history/",
    "problem": ""
   },
   "s_TSM": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/TSM/history/",
    "problem": ""
   },
   "s_VT": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/VT/history/",
    "problem": ""
   },
   "s_WDS_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/WDS.AX/history/",
    "problem": ""
   },
   "s_WOW_AX": {
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "rows": 2531,
    "src": "https://finance.yahoo.com/quote/WOW.AX/history/",
    "problem": ""
   },
   "s_XOM": {
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "rows": 2512,
    "src": "https://finance.yahoo.com/quote/XOM/history/",
    "problem": ""
   },
   "RBA": {
-   "last": "2026-12-07",
-   "rows": 4033,
+   "last": "2026-12-08",
+   "rows": 4034,
    "src": "https://www.rba.gov.au/statistics/cash-rate/",
    "problem": ""
   },
   "AUD": {
-   "last": "2026-12-07",
-   "rows": 988,
+   "last": "2026-12-09",
+   "rows": 990,
    "src": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
    "problem": ""
   },
@@ -392,14 +392,14 @@
    "problem": ""
   },
   "AUPE": {
-   "last": "2026-12-08",
-   "rows": 1,
+   "last": "2026-12-09",
+   "rows": 2,
    "src": "https://worldperatio.com/area/australia/",
    "problem": ""
   },
   "USPE": {
-   "last": "2026-12-08",
-   "rows": 1,
+   "last": "2026-12-09",
+   "rows": 2,
    "src": "https://worldperatio.com/index/sp-500/",
    "problem": ""
   }
