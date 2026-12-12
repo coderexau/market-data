@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T11:37:04Z",
+ "updated": "2026-12-12T11:00:48Z",
  "series": {
   "DFEDTARU": {
-   "last": "2026-12-09",
-   "rows": 6568,
+   "last": "2026-12-11",
+   "rows": 6570,
    "src": "https://fred.stlouisfed.org/series/DFEDTARU",
    "problem": ""
   },
@@ -14,62 +14,62 @@
    "problem": ""
   },
   "DGS2": {
-   "last": "2026-12-09",
-   "rows": 6737,
+   "last": "2026-12-10",
+   "rows": 6738,
    "src": "https://fred.stlouisfed.org/series/DGS2",
    "problem": ""
   },
   "DGS10": {
-   "last": "2026-12-09",
-   "rows": 6737,
+   "last": "2026-12-10",
+   "rows": 6738,
    "src": "https://fred.stlouisfed.org/series/DGS10",
    "problem": ""
   },
   "DGS30": {
-   "last": "2026-12-09",
-   "rows": 6737,
+   "last": "2026-12-10",
+   "rows": 6738,
    "src": "https://fred.stlouisfed.org/series/DGS30",
    "problem": ""
   },
   "DFII10": {
-   "last": "2026-12-09",
-   "rows": 5988,
+   "last": "2026-12-10",
+   "rows": 5989,
    "src": "https://fred.stlouisfed.org/series/DFII10",
    "problem": ""
   },
   "T10YIE": {
-   "last": "2026-12-10",
-   "rows": 5989,
+   "last": "2026-12-11",
+   "rows": 5990,
    "src": "https://fred.stlouisfed.org/series/T10YIE",
    "problem": ""
   },
   "T10Y2Y": {
-   "last": "2026-12-10",
-   "rows": 6738,
+   "last": "2026-12-11",
+   "rows": 6739,
    "src": "https://fred.stlouisfed.org/series/T10Y2Y",
    "problem": ""
   },
   "T10Y3M": {
-   "last": "2026-12-10",
-   "rows": 6738,
+   "last": "2026-12-11",
+   "rows": 6739,
    "src": "https://fred.stlouisfed.org/series/T10Y3M",
    "problem": ""
   },
   "BAMLH0A0HYM2": {
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "rows": 786,
    "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "problem": ""
   },
   "BAMLC0A0CM": {
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "rows": 785,
    "src": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
    "problem": ""
   },
   "VIXCLS": {
-   "last": "2026-12-09",
-   "rows": 6810,
+   "last": "2026-12-10",
+   "rows": 6811,
    "src": "https://fred.stlouisfed.org/series/VIXCLS",
    "problem": ""
   },
@@ -80,14 +80,14 @@
    "problem": ""
   },
   "SP500": {
-   "last": "2026-12-09",
-   "rows": 2512,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://fred.stlouisfed.org/series/SP500",
    "problem": ""
   },
   "NIKKEI225": {
-   "last": "2026-12-10",
-   "rows": 6598,
+   "last": "2026-12-11",
+   "rows": 6599,
    "src": "https://fred.stlouisfed.org/series/NIKKEI225",
    "problem": ""
   },
@@ -164,8 +164,8 @@
    "problem": ""
   },
   "GSPC": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/^GSPC/history/",
    "problem": ""
   },
@@ -224,20 +224,20 @@
    "problem": ""
   },
   "s_AAPL": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/AAPL/history/",
    "problem": ""
   },
   "s_AMZN": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/AMZN/history/",
    "problem": ""
   },
   "s_ASML": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/ASML/history/",
    "problem": ""
   },
@@ -248,7 +248,7 @@
    "problem": ""
   },
   "s_BTC_AUD": {
-   "last": "2026-12-11",
+   "last": "2026-12-12",
    "rows": 3653,
    "src": "https://finance.yahoo.com/quote/BTC-AUD/history/",
    "problem": ""
@@ -266,8 +266,8 @@
    "problem": ""
   },
   "s_GLD": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/GLD/history/",
    "problem": ""
   },
@@ -278,32 +278,32 @@
    "problem": ""
   },
   "s_GOOGL": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/GOOGL/history/",
    "problem": ""
   },
   "s_INDA": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/INDA/history/",
    "problem": ""
   },
   "s_IVV": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/IVV/history/",
    "problem": ""
   },
   "s_JPM": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/JPM/history/",
    "problem": ""
   },
   "s_LLY": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/LLY/history/",
    "problem": ""
   },
@@ -314,14 +314,14 @@
    "problem": ""
   },
   "s_MSFT": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/MSFT/history/",
    "problem": ""
   },
   "s_NVDA": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/NVDA/history/",
    "problem": ""
   },
@@ -332,14 +332,14 @@
    "problem": ""
   },
   "s_TSM": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/TSM/history/",
    "problem": ""
   },
   "s_VT": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/VT/history/",
    "problem": ""
   },
@@ -356,8 +356,8 @@
    "problem": ""
   },
   "s_XOM": {
-   "last": "2026-12-10",
-   "rows": 2513,
+   "last": "2026-12-11",
+   "rows": 2514,
    "src": "https://finance.yahoo.com/quote/XOM/history/",
    "problem": ""
   },
@@ -392,14 +392,14 @@
    "problem": ""
   },
   "AUPE": {
-   "last": "2026-12-11",
-   "rows": 4,
+   "last": "2026-12-12",
+   "rows": 5,
    "src": "https://worldperatio.com/area/australia/",
    "problem": ""
   },
   "USPE": {
-   "last": "2026-12-11",
-   "rows": 4,
+   "last": "2026-12-12",
+   "rows": 5,
    "src": "https://worldperatio.com/index/sp-500/",
    "problem": ""
   }
