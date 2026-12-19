@@ -16,6 +16,8 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install --quiet yfinance==0.2.65 pandas requests
       - run: python fetch.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - name: Save
         run: |
           git config user.name "market-data robot"
