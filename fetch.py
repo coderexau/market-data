@@ -29,15 +29,17 @@ def save(k, rows, src, start="1990-01-01"):
               open(f"{OUT}/{k}.json", "w"), separators=(",", ":"))
     MAN["series"][k] = {"last": rows[-1][0] if rows else None, "rows": len(rows), "src": src, "problem": "; ".join(prob)}
 
-def get(url, tries=3):
+def get(url, tries=5, timeout=60):
+    err = None
     for i in range(tries):
         try:
-            r = requests.get(url, headers=H, timeout=60)
+            r = requests.get(url, headers=H, timeout=timeout)
             if r.ok and r.content: return r
+            err = "HTTP %s" % r.status_code
         except Exception as e:
-            err = e
-        time.sleep(3 * (i + 1))
-    raise RuntimeError("download failed: " + url)
+            err = type(e).__name__
+        time.sleep(5 * (i + 1))   # wait longer each time: 5, 10, 15, 20, 25 seconds
+    raise RuntimeError("download failed (%s): %s" % (err, url.split("api_key=")[0]))
 
 def step(name, fn):
     try: fn()
@@ -46,15 +48,23 @@ def step(name, fn):
         print("FAILED", name, e, file=sys.stderr)
 
 # FRED: official US data, full history as CSV
+FRED_KEY = os.environ.get("FRED_API_KEY", "").strip()
 def fred(sid):
-    r = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}")
     rows = {}
-    for row in csv.reader(io.StringIO(r.text)):
-        if len(row) == 2 and re.match(r"\d{4}-\d{2}-\d{2}", row[0]):
-            try: rows[row[0]] = float(row[1])
+    if FRED_KEY:   # official FRED data service with a free key: stable, made for programs
+        r = get("https://api.stlouisfed.org/fred/series/observations?series_id=%s&file_type=json&observation_start=2000-01-01&api_key=%s" % (sid, FRED_KEY))
+        for o in r.json().get("observations", []):
+            try: rows[o["date"]] = float(o["value"])
             except ValueError: pass
+    else:          # no key: old graph download, slow and sometimes refused
+        r = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=2000-01-01")
+        for row in csv.reader(io.StringIO(r.text)):
+            if len(row) == 2 and re.match(r"\d{4}-\d{2}-\d{2}", row[0]):
+                try: rows[row[0]] = float(row[1])
+                except ValueError: pass
     save(sid, rows, f"https://fred.stlouisfed.org/series/{sid}", "2000-01-01")
-for s in FRED: step(s, lambda s=s: fred(s))
+for s in FRED:
+    step(s, lambda s=s: fred(s)); time.sleep(1)   # one request a second, so FRED does not throttle us
 
 # Yahoo Finance daily closes, with Stooq as backup for indices
 import yfinance as yf
