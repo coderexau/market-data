@@ -1,11 +1,8 @@
 {
- "updated": "2026-12-19T00:24:50Z",
+ "updated": "2026-12-19T01:24:16Z",
  "series": {
   "DFEDTARU": {
-   "last": "2026-12-18",
-   "rows": 6577,
-   "src": "https://fred.stlouisfed.org/series/DFEDTARU",
-   "problem": ""
+   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU"
   },
   "IRLTLT01AUM156N": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01AUM156N"
@@ -20,13 +17,13 @@
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30"
   },
   "DFII10": {
-   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
+   "last": "2026-12-17",
+   "rows": 5994,
+   "src": "https://fred.stlouisfed.org/series/DFII10",
+   "problem": ""
   },
   "T10YIE": {
-   "last": "2026-12-18",
-   "rows": 5995,
-   "src": "https://fred.stlouisfed.org/series/T10YIE",
-   "problem": ""
+   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
   },
   "T10Y2Y": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y"
@@ -35,10 +32,7 @@
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M"
   },
   "BAMLH0A0HYM2": {
-   "last": "2026-12-17",
-   "rows": 786,
-   "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "problem": ""
+   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
   },
   "BAMLC0A0CM": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM"
@@ -50,7 +44,10 @@
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI"
   },
   "SP500": {
-   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+   "last": "2026-12-17",
+   "rows": 2513,
+   "src": "https://fred.stlouisfed.org/series/SP500",
+   "problem": ""
   },
   "NIKKEI225": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NIKKEI225"
@@ -62,7 +59,10 @@
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
   },
   "DCOILBRENTEU": {
-   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
+   "last": "2026-12-15",
+   "rows": 6531,
+   "src": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+   "problem": ""
   },
   "PIORECRUSDM": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PIORECRUSDM"
@@ -71,7 +71,10 @@
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL"
   },
   "CPILFESL": {
-   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL"
+   "last": "2026-11-01",
+   "rows": 322,
+   "src": "https://fred.stlouisfed.org/series/CPILFESL",
+   "problem": ""
   },
   "PAYEMS": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS"
@@ -83,10 +86,7 @@
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME"
   },
   "ICSA": {
-   "last": "2026-12-12",
-   "rows": 1407,
-   "src": "https://fred.stlouisfed.org/series/ICSA",
-   "problem": ""
+   "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA"
   },
   "LRUNTTTTAUM156S": {
    "problem": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTAUM156S"
@@ -158,20 +158,20 @@
    "problem": ""
   },
   "s_AAPL": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/AAPL/history/",
    "problem": ""
   },
   "s_AMZN": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/AMZN/history/",
    "problem": ""
   },
   "s_ASML": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/ASML/history/",
    "problem": ""
   },
@@ -200,8 +200,8 @@
    "problem": ""
   },
   "s_GLD": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/GLD/history/",
    "problem": ""
   },
@@ -212,32 +212,32 @@
    "problem": ""
   },
   "s_GOOGL": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/GOOGL/history/",
    "problem": ""
   },
   "s_INDA": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/INDA/history/",
    "problem": ""
   },
   "s_IVV": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/IVV/history/",
    "problem": ""
   },
   "s_JPM": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/JPM/history/",
    "problem": ""
   },
   "s_LLY": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/LLY/history/",
    "problem": ""
   },
@@ -248,14 +248,14 @@
    "problem": ""
   },
   "s_MSFT": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/MSFT/history/",
    "problem": ""
   },
   "s_NVDA": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/NVDA/history/",
    "problem": ""
   },
@@ -266,14 +266,14 @@
    "problem": ""
   },
   "s_TSM": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/TSM/history/",
    "problem": ""
   },
   "s_VT": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/VT/history/",
    "problem": ""
   },
@@ -290,8 +290,8 @@
    "problem": ""
   },
   "s_XOM": {
-   "last": "2026-12-18",
-   "rows": 2514,
+   "last": "2026-12-17",
+   "rows": 2513,
    "src": "https://finance.yahoo.com/quote/XOM/history/",
    "problem": ""
   },
@@ -339,27 +339,27 @@
   }
  },
  "problems": {
+  "DFEDTARU": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
   "IRLTLT01AUM156N": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01AUM156N",
   "DGS2": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
   "DGS10": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
   "DGS30": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30",
-  "DFII10": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
+  "T10YIE": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
   "T10Y2Y": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
   "T10Y3M": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M",
+  "BAMLH0A0HYM2": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
   "BAMLC0A0CM": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
   "VIXCLS": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
   "NFCI": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
-  "SP500": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
   "NIKKEI225": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NIKKEI225",
   "DEXUSAL": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSAL",
   "DTWEXBGS": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-  "DCOILBRENTEU": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
   "PIORECRUSDM": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PIORECRUSDM",
   "CPIAUCSL": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-  "CPILFESL": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL",
   "PAYEMS": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
   "UNRATE": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
   "SAHMREALTIME": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
+  "ICSA": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
   "LRUNTTTTAUM156S": "RuntimeError: download failed: https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTAUM156S"
  }
 }
