@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:06:24Z",
+ "updated": "2026-12-26T02:24:56Z",
  "series": {
   "DFEDTARU": {
    "last": "2026-12-25",
@@ -392,7 +392,10 @@
    "problem": ""
   },
   "AUPE": {
-   "problem": "RuntimeError: download failed (ReadTimeout): https://worldperatio.com/area/australia/"
+   "last": "2026-12-26",
+   "rows": 14,
+   "src": "https://worldperatio.com/area/australia/",
+   "problem": ""
   },
   "USPE": {
    "last": "2026-12-26",
@@ -401,7 +404,5 @@
    "problem": ""
   }
  },
- "problems": {
-  "AUPE": "RuntimeError: download failed (ReadTimeout): https://worldperatio.com/area/australia/"
- }
+ "problems": {}
 }
