@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T02:38:52Z",
+ "updated": "2026-12-26T01:06:24Z",
  "series": {
   "DFEDTARU": {
-   "last": "2026-12-24",
-   "rows": 6583,
+   "last": "2026-12-25",
+   "rows": 6584,
    "src": "https://fred.stlouisfed.org/series/DFEDTARU",
    "problem": ""
   },
@@ -86,8 +86,8 @@
    "problem": ""
   },
   "NIKKEI225": {
-   "last": "2026-12-24",
-   "rows": 6608,
+   "last": "2026-12-25",
+   "rows": 6609,
    "src": "https://fred.stlouisfed.org/series/NIKKEI225",
    "problem": ""
   },
@@ -170,8 +170,8 @@
    "problem": ""
   },
   "N225": {
-   "last": "2026-12-25",
-   "rows": 2443,
+   "last": "2026-12-24",
+   "rows": 2442,
    "src": "https://finance.yahoo.com/quote/^N225/history/",
    "problem": ""
   },
@@ -182,8 +182,8 @@
    "problem": ""
   },
   "SSEC": {
-   "last": "2026-12-25",
-   "rows": 2427,
+   "last": "2026-12-24",
+   "rows": 2426,
    "src": "https://finance.yahoo.com/quote/000001.SS/history/",
    "problem": ""
   },
@@ -248,7 +248,7 @@
    "problem": ""
   },
   "s_BTC_AUD": {
-   "last": "2026-12-25",
+   "last": "2026-12-26",
    "rows": 3652,
    "src": "https://finance.yahoo.com/quote/BTC-AUD/history/",
    "problem": ""
@@ -392,17 +392,16 @@
    "problem": ""
   },
   "AUPE": {
-   "last": "2026-12-25",
-   "rows": 13,
-   "src": "https://worldperatio.com/area/australia/",
-   "problem": ""
+   "problem": "RuntimeError: download failed (ReadTimeout): https://worldperatio.com/area/australia/"
   },
   "USPE": {
-   "last": "2026-12-25",
-   "rows": 13,
+   "last": "2026-12-26",
+   "rows": 14,
    "src": "https://worldperatio.com/index/sp-500/",
    "problem": ""
   }
  },
- "problems": {}
+ "problems": {
+  "AUPE": "RuntimeError: download failed (ReadTimeout): https://worldperatio.com/area/australia/"
+ }
 }
