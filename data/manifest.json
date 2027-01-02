@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T02:50:09Z",
+ "updated": "2027-01-02T01:57:48Z",
  "series": {
   "DFEDTARU": {
-   "last": "2026-12-31",
-   "rows": 6590,
+   "last": "2027-01-01",
+   "rows": 6591,
    "src": "https://fred.stlouisfed.org/series/DFEDTARU",
    "problem": ""
   },
@@ -248,7 +248,7 @@
    "problem": ""
   },
   "s_BTC_AUD": {
-   "last": "2027-01-01",
+   "last": "2027-01-02",
    "rows": 3652,
    "src": "https://finance.yahoo.com/quote/BTC-AUD/history/",
    "problem": ""
@@ -392,14 +392,14 @@
    "problem": ""
   },
   "AUPE": {
-   "last": "2027-01-01",
-   "rows": 18,
+   "last": "2027-01-02",
+   "rows": 19,
    "src": "https://worldperatio.com/area/australia/",
    "problem": ""
   },
   "USPE": {
-   "last": "2027-01-01",
-   "rows": 18,
+   "last": "2027-01-02",
+   "rows": 19,
    "src": "https://worldperatio.com/index/sp-500/",
    "problem": ""
   }
